@@ -1,0 +1,75 @@
+CRITICAL - 2026-01-27 23:27:46 --> ErrorException: Undefined variable $key
+[Method: GET, Route: katalog]
+in APPPATH\Views\pages\katalog.php on line 154.
+ 1 APPPATH\Views\pages\katalog.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $key', 'C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php', 154)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('pages/katalog', [], true)
+ 5 APPPATH\Controllers\Katalog.php(20): view('pages/katalog', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Katalog->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Katalog))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\Website_Sapi\\public\\index.php')
+CRITICAL - 2026-01-27 23:27:49 --> ErrorException: Undefined variable $key
+[Method: GET, Route: katalog]
+in APPPATH\Views\pages\katalog.php on line 154.
+ 1 APPPATH\Views\pages\katalog.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $key', 'C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php', 154)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('pages/katalog', [], true)
+ 5 APPPATH\Controllers\Katalog.php(20): view('pages/katalog', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Katalog->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Katalog))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\Website_Sapi\\public\\index.php')
+CRITICAL - 2026-01-27 23:28:39 --> ErrorException: Undefined variable $key
+[Method: GET, Route: katalog]
+in APPPATH\Views\pages\katalog.php on line 154.
+ 1 APPPATH\Views\pages\katalog.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $key', 'C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php', 154)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('pages/katalog', [], true)
+ 5 APPPATH\Controllers\Katalog.php(20): view('pages/katalog', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Katalog->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Katalog))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\Website_Sapi\\public\\index.php')
+CRITICAL - 2026-01-27 23:28:42 --> ErrorException: Undefined variable $key
+[Method: GET, Route: katalog]
+in APPPATH\Views\pages\katalog.php on line 154.
+ 1 APPPATH\Views\pages\katalog.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $key', 'C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php', 154)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('pages/katalog', [], true)
+ 5 APPPATH\Controllers\Katalog.php(20): view('pages/katalog', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Katalog->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Katalog))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\Website_Sapi\\public\\index.php')
+CRITICAL - 2026-01-27 23:28:43 --> ErrorException: Undefined variable $key
+[Method: GET, Route: katalog]
+in APPPATH\Views\pages\katalog.php on line 154.
+ 1 APPPATH\Views\pages\katalog.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $key', 'C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php', 154)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\Website_Sapi\\app\\Views\\pages\\katalog.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('pages/katalog', [], true)
+ 5 APPPATH\Controllers\Katalog.php(20): view('pages/katalog', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Katalog->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Katalog))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\Website_Sapi\\public\\index.php')
